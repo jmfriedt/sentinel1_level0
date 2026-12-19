@@ -8,7 +8,8 @@ with the slides at http://jmfriedt.free.fr/slides_sentinel_raw.pdf.
 
 I am proud to learn that <a href="https://ieeexplore.ieee.org/document/10183833/">Finding Ground-Based 
 Radars in SAR Images: Localizing Radio Frequency Interference Using Unsupervised Deep Learning</a> has used
-this software for their work (see their [37]).
+this software for their work (see their [37]) also in <a href="https://backend.orbit.dtu.dk/ws/portalfiles/portal/390125979/Maritime_Surveillance_Finding_Dark_Ships_with_Satellites_and_Artificial_Intelligence.pdf">Maritime Surveillance Finding Dark 
+Ships with Satellites and Artificial Intelligence</a>.
 
 This software might possibly be used as a prequel to https://multiply-sar-pre-processing.readthedocs.io/en/master/. This software might be superseded with
 https://github.com/avalentino/s1isp since this <a href="https://forum.step.esa.int/t/how-to-decode-sentinel-a-l0-raw-data-how-to-accomplish-range-compression-correctly/8117/37">STEP forum</a> post concludes with the removal of the reference
